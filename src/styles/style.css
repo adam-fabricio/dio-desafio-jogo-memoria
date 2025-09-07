@@ -54,7 +54,6 @@ h2{
     height: 430px;
     display: flex;
     flex-wrap: wrap;
-    border: 1px solid red;
     gap: 10px;
     transform-style: preserve-3d;
     perspective: 500px;
@@ -78,7 +77,6 @@ h2{
     position: absolute;
     background: #404040;
     inset: 0;
-    opacity: 0.85;
     transition: 0.25s;
     transform: rotateY(0deg);
     backface-visibility: hidden;
@@ -88,8 +86,7 @@ h2{
     transform: rotateY(0deg);
 }
 
-.boxOpen::after,
-.boxMatch::after{
+.boxOpen::after{
     transform: rotateY(180deg);
 }
 
