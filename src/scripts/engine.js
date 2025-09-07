@@ -39,3 +39,15 @@ function handleClick() {
         setTimeout(checkMatch, 500);
     }
 }
+
+function checkMatch (){
+    if (openCards[0].innerHTML !== openCards[1].innerHTML) {
+        openCards[0].classList.remove("boxOpen");
+        openCards[1].classList.remove("boxOpen");
+    }
+    openCards = [];
+
+    if (document.querySelectorAll(".boxOpen").length === emojis.length) {
+        alert("fim");
+    }
+}
